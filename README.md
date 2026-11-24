@@ -11,12 +11,13 @@ The best public collection of arrangements is the gallery by Parpalak and Utkin
 
 | n  | triangles | upper bound | found (2026) | file |
 |----|-----------|-------------|--------------|------|
-| 39 | **477**   | 481         | Nov 2  | [certificates/n39_477.json](certificates/n39_477.json) |
+| 39 | 477 (now beaten: 480 by Parpalak–Utkin, Nov 21) | 481 | Nov 2  | [certificates/n39_477.json](certificates/n39_477.json) |
 | 39 | 475 (superseded) | 481      | Oct 26 | [certificates/n39_475.json](certificates/n39_475.json) |
 | 39 | 474 (superseded) | 481      | Oct 24 | [certificates/n39_474.json](certificates/n39_474.json) |
 | 39 | 472 (superseded) | 481      | Oct 24 | [certificates/n39_472.json](certificates/n39_472.json) |
 | 39 | 471 (ties lavaskiller's Oct 2 result) | 481 | Oct 23 | [certificates/n39_471.json](certificates/n39_471.json) |
-| 40 | **497**   | 502         | Nov 3  | [certificates/n40_497.json](certificates/n40_497.json) |
+| 40 | **499**   | 502         | Nov 24 | [certificates/n40_499.json](certificates/n40_499.json) |
+| 40 | 497 (superseded) | 502      | Nov 3  | [certificates/n40_497.json](certificates/n40_497.json) |
 | 40 | 496 (superseded) | 502         | Nov 2  | [certificates/n40_496.json](certificates/n40_496.json) |
 | 40 | 495 (superseded) | 502      | Oct 21 | [certificates/n40_495.json](certificates/n40_495.json) |
 | 47 | **701**   | 705         | Nov 2  | [certificates/n47_701.json](certificates/n47_701.json) |
@@ -29,6 +30,19 @@ The best public collection of arrangements is the gallery by Parpalak and Utkin
 | 48 | 722 (superseded) | 736      | Oct 26 | [certificates/n48_722.json](certificates/n48_722.json) |
 | 74 | 1763 (now beaten: 1764 by Parpalak–Utkin) | 1767 | Oct 17 | [certificates/n74_1763.json](certificates/n74_1763.json) |
 | 98 | 3119      | 3125        | Oct 19 | [certificates/n98_3119.json](certificates/n98_3119.json) |
+
+**40 lines, 499 triangles (Nov 24).** On Nov 21 Parpalak and Utkin added a 39-line arrangement
+with 480 triangles and a 40-line arrangement with 498 to their gallery
+([ud1/kobon-solutions](https://github.com/ud1/kobon-solutions): 39-s/39-2m37p5wkx03lr and
+40-s/40-1j0na3qsio4nd). Both beat our 477 and 497 below. Their 40 lines are the 39 lines plus
+the line that was at infinity. Our 499 starts from their 498. That arrangement contains a bundle
+of 20 lines that cross each other in a regular pattern. We kept the orientation of every triple
+with at least two bundle lines, and let a SAT solver choose all the other triples again, asking
+for 499 triangles. The answer differs from their arrangement in 18 triples and can be drawn with
+straight lines. It is simple (no parallel lines, no triple points). For simple arrangements of
+40 lines the upper bound is 500 (Blanc). Coordinates are exact integers of about 60 bits.
+
+![40 lines, 499 triangles](images/n40_499.png)
 
 **Far-line doubling: 39 lines / 477, 40 / 496, 47 / 701, 48 / 724 triangles.** All four
 arrangements are simple (no parallel lines, no triple points) and come from one construction,
@@ -252,6 +266,7 @@ For 39, 40, 47 and 48 lines there is also a list of the triangles themselves:
 [certificates/n39_472_triangles.json](certificates/n39_472_triangles.json),
 [certificates/n39_471_triangles.json](certificates/n39_471_triangles.json),
 [certificates/n40_495_triangles.json](certificates/n40_495_triangles.json),
+[certificates/n40_499_triangles.json](certificates/n40_499_triangles.json),
 [certificates/n47_692_triangles.json](certificates/n47_692_triangles.json) and
 [certificates/n48_722_triangles.json](certificates/n48_722_triangles.json). Each entry
 gives the three lines (0-based indices into the lines file) and the corners as exact
