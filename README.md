@@ -16,7 +16,8 @@ The best public collection of arrangements is the gallery by Parpalak and Utkin
 | 39 | 474 (superseded) | 481      | Oct 24 | [certificates/n39_474.json](certificates/n39_474.json) |
 | 39 | 472 (superseded) | 481      | Oct 24 | [certificates/n39_472.json](certificates/n39_472.json) |
 | 39 | 471 (ties lavaskiller's Oct 2 result) | 481 | Oct 23 | [certificates/n39_471.json](certificates/n39_471.json) |
-| 40 | **499**   | 502         | Nov 24 | [certificates/n40_499.json](certificates/n40_499.json) |
+| 40 | **500**   | 506         | Dec 19 | [certificates/n40_500.json](certificates/n40_500.json) |
+| 40 | 499 (superseded) | 502      | Nov 24 | [certificates/n40_499.json](certificates/n40_499.json) |
 | 40 | 497 (superseded) | 502      | Nov 3  | [certificates/n40_497.json](certificates/n40_497.json) |
 | 40 | 496 (superseded) | 502         | Nov 2  | [certificates/n40_496.json](certificates/n40_496.json) |
 | 40 | 495 (superseded) | 502      | Oct 21 | [certificates/n40_495.json](certificates/n40_495.json) |
@@ -30,6 +31,35 @@ The best public collection of arrangements is the gallery by Parpalak and Utkin
 | 48 | 722 (superseded) | 736      | Oct 26 | [certificates/n48_722.json](certificates/n48_722.json) |
 | 74 | 1763 (now beaten: 1764 by Parpalak–Utkin) | 1767 | Oct 17 | [certificates/n74_1763.json](certificates/n74_1763.json) |
 | 98 | 3119      | 3125        | Oct 19 | [certificates/n98_3119.json](certificates/n98_3119.json) |
+
+**40 lines, 500 triangles (Dec 19).** One more than the 499 below. Unlike the 499, this
+arrangement is not simple: lines 10, 17 and 24 meet in one point, and lines 16, 17 and 39 meet in
+another (0-based indices in the file). There are no parallel lines, so the 40 lines cross in 776
+points.
+
+We took one of our 499-triangle arrangements and deleted line 17. (That 499 had been made by
+adding a 40th line to Parpalak and Utkin's 39-line arrangement with 480 triangles and moving all
+lines together.) The 39 lines that remain have
+481 triangles in the projective plane, which is the maximum for 39 lines. We then listed the ways
+a 40th line can be threaded through those 39 lines. Of 1,206 candidate routes, 124 would give 500
+triangles if they could be drawn with a straight line. The one that worked passes through the
+crossing of lines 10 and 24 as well as the crossing of lines 16 and 39, and goes around the
+crossing of lines 10 and 26 on the other side. All 40 lines were then moved together numerically
+until this arrangement was straight, with both triple points exact.
+
+The original solution has coefficients of 4441 bits, and its crossings are too close together to
+plot. The file here is a redrawing of it: the line at infinity was moved inside its cell, the
+triangle sizes were evened out, and the coordinates were rounded to integers of at most 47 bits,
+with line 17 rebuilt exactly through both triple points. All 780 pair determinants and all 9,880
+triple determinants have the same signs as in the original, so it is the same labelled arrangement
+with the same 500 triangles.
+
+OEIS lists floor(n(n-2)/3) = 506 as the upper bound for 40 lines. Blanc's bound of 500 covers only
+arrangements without triple points, so it does not apply here. Parpalak and Utkin conjecture
+(arXiv:2611.03096, Conjecture 5.1) that floor(n(n-2)/3) - floor(n/6) is an upper bound for every
+even n. For n = 40 that is 500, so if the conjecture holds, 500 is the maximum.
+
+![40 lines, 500 triangles](images/n40_500.png)
 
 **40 lines, 499 triangles (Nov 24).** On Nov 21 Parpalak and Utkin added a 39-line arrangement
 with 480 triangles and a 40-line arrangement with 498 to their gallery
@@ -267,6 +297,7 @@ For 39, 40, 47 and 48 lines there is also a list of the triangles themselves:
 [certificates/n39_471_triangles.json](certificates/n39_471_triangles.json),
 [certificates/n40_495_triangles.json](certificates/n40_495_triangles.json),
 [certificates/n40_499_triangles.json](certificates/n40_499_triangles.json),
+[certificates/n40_500_triangles.json](certificates/n40_500_triangles.json),
 [certificates/n47_692_triangles.json](certificates/n47_692_triangles.json) and
 [certificates/n48_722_triangles.json](certificates/n48_722_triangles.json). Each entry
 gives the three lines (0-based indices into the lines file) and the corners as exact
