@@ -61,6 +61,8 @@ even n. For n = 40 that is 500, so if the conjecture holds, 500 is the maximum.
 
 ![40 lines, 500 triangles](images/n40_500.png)
 
+Two print-ready posters of this arrangement are in [posters/40-500](posters/40-500).
+
 **40 lines, 499 triangles (Nov 24).** On Nov 21 Parpalak and Utkin added a 39-line arrangement
 with 480 triangles and a 40-line arrangement with 498 to their gallery
 ([ud1/kobon-solutions](https://github.com/ud1/kobon-solutions): 39-s/39-2m37p5wkx03lr and
